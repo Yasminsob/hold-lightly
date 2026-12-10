@@ -14,7 +14,7 @@ import "./style.css";
 const SERVER_URL =
   location.hostname === "localhost"
     ? "ws://localhost:3000"
-    : "wss://YOUR-SERVICE-NAME.onrender.com";
+    : "wss://hold-lightly.onrender.com";
 
 function App() {
   // landing -> arrive -> notice -> appreciate -> choose -> sky
