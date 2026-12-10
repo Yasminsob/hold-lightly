@@ -1,5 +1,11 @@
 Meditation style web about attachment and appreciation. User takes a short guided session, shares a thought and it becomes a lantern shared live.
 
+Live site:
+https://yasminsob.github.io/hold-lightly/
+
+Server:
+https://hold-lightly.onrender.com
+
 The Pages:
 1. Arrive (slow breaths with a circle)
 2. Notice (pick whats on your mind and write one line or use the suggest button)
